@@ -1,0 +1,91 @@
+{
+  "business": {
+    "name": "Brauman Trockenbau",
+    "tagline": "Innenausbau und Renovierungsarbeiten in Muenchen und Umgebung",
+    "intro": "Brauman Trockenbau aus Maisach ist ein lokal verankerter Fachbetrieb fuer Trockenbau, Innenausbau und Renovierungsarbeiten. Der Betrieb begleitet Projekte von der Beratung und Planung bis zur sauberen Umsetzung.",
+    "address": "Schmidhammerstr. 7, 82216 Maisach",
+    "serviceArea": "Maisach, Fuerstenfeldbruck, Dachau, Augsburg, Muenchen und Umland",
+    "phone": "08141 31 850 36",
+    "fax": "08141 31 850 37",
+    "mobile": "0179 929 16 50",
+    "email": "info@brauman-trockenbau.de",
+    "website": "https://brauman-trockenbau.de/",
+    "facebook": "https://www.facebook.com/brauman.trockenbau/"
+  },
+  "hero": {
+    "eyebrow": "Trockenbau aus Maisach",
+    "headline": "Praeziser Innenausbau fuer Raeume, die funktionieren und gut aussehen.",
+    "copy": "Wandsysteme, Deckensysteme, Akustikloesungen, Dachausbau und Renovierungen aus einer Hand.",
+    "primaryAction": "Projekt anfragen",
+    "secondaryAction": "Leistungen ansehen"
+  },
+  "stats": [
+    {
+      "value": "4.5/5",
+      "label": "Google-Bewertung laut Branchenprofilen"
+    },
+    {
+      "value": "5.0/5",
+      "label": "Facebook-Bewertung laut Trustlocal"
+    },
+    {
+      "value": "Region",
+      "label": "Muenchen, Dachau, FFB und Umland"
+    }
+  ],
+  "services": [
+    {
+      "title": "Wandverkleidungen und Wandsysteme",
+      "text": "Trennwaende, Gipskartonwaende und funktionale Wandloesungen fuer Wohnraeume, Bueros und Umbauten."
+    },
+    {
+      "title": "Deckensysteme und Akustikdecken",
+      "text": "Abgehaengte Decken, Mineralfaserdecken und Akustikloesungen fuer ruhigere, klarere Raeume."
+    },
+    {
+      "title": "Dachausbau",
+      "text": "Mehr nutzbare Flaeche unter dem Dach mit Trockenbau, Daemmung und sauberem Innenausbau."
+    },
+    {
+      "title": "Renovierungsarbeiten",
+      "text": "Komplette Renovierungen, Innenausbau, Bodenarbeiten und Waermedaemmung mit direkter Abstimmung."
+    }
+  ],
+  "process": [
+    "Beratung vor Ort oder telefonisch",
+    "Massgeschneiderte Planung fuer Wand, Decke oder Ausbau",
+    "Termintreue Ausfuehrung mit sauberer Baustelle",
+    "Kontrolle, Uebergabe und klare Kommunikation"
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Heller Rohbau-Innenraum",
+      "caption": "hier könnten Ihre Bilder sein"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Moderner ausgebauter Wohnraum",
+      "caption": "hier könnten Ihre Bilder sein"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1589384267710-7a170981ca78?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Handwerker bei Innenausbauarbeiten",
+      "caption": "hier könnten Ihre Bilder sein"
+    }
+  ],
+  "reviews": {
+    "summary": "Ausgezeichnete Rueckmeldungen aus oeffentlichen Profilen",
+    "google": "Google 4.5/5 aus 4 Bewertungen laut Das Oertliche und Trustlocal",
+    "trustlocal": "Trustlocal fuehrt 4.6/5 aus 5 Bewertungen aus 2 Quellen",
+    "sample": "Oeffentliche Branchenprofile heben Zuverlaessigkeit, saubere Umsetzung, Kompetenz und gutes Preis-Leistungs-Verhaeltnis hervor.",
+    "googleUrl": "https://www.google.com/search?q=Brauman+Trockenbau+Schmidhammerstr.+7+82216+Maisach+Bewertungen"
+  },
+  "sources": [
+    "https://brauman-trockenbau.de/",
+    "https://www.dasoertliche.de/Themen/Brauman-Trockenbau-Maisach-Schmidhammerstr",
+    "https://trustlocal.de/bayern/maisach/trockenbauer/brauman-trockenbau/",
+    "https://branchenbuch.portal.muenchen.de/mhp/1246831/",
+    "https://mappde.com/brauman-trockenbau-i3792137.html"
+  ]
+}
